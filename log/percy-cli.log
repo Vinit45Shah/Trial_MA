@@ -1,0 +1,237 @@
+[percy] Notice: Percy collects CI logs to improve service and enhance your experience. These logs help us debug issues and provide insights on your dashboards, making it easier to optimize the product experience. Logs are stored securely for 30 days. You can opt out anytime with export PERCY_CLIENT_ERROR_LOGS=false, but keeping this enabled helps us offer the best support and features.
+[percy] Percy has started!
+[percy] Finalized build #1: https://percy.io/9560f98d/web/testing-ai-agent-442f7f5d/builds/45379611
+[percy] Detected error for percy build
+[percy] Failure: Snapshot command was not called
+[percy] Failure Reason: Snapshot Command was not called. please check your CI for errors
+[percy] Suggestion: Try using percy snapshot command to take snapshots
+[percy] Refer to the below Doc Links for the same
+[percy] * https://www.browserstack.com/docs/percy/take-percy-snapshots/
+[percy] Build's CLI and CI logs sent successfully. Please share this log ID with Percy team in case of any issues - 45379611_build_45379611_cli_62881cd4b17e653005887614cea98294c3e57c25
+[percy] Notice: Percy collects CI logs to improve service and enhance your experience. These logs help us debug issues and provide insights on your dashboards, making it easier to optimize the product experience. Logs are stored securely for 30 days. You can opt out anytime with export PERCY_CLIENT_ERROR_LOGS=false, but keeping this enabled helps us offer the best support and features.
+[percy] Percy has started!
+[percy] Finalized build #2: https://percy.io/9560f98d/web/testing-ai-agent-442f7f5d/builds/45379766
+[percy] Detected error for percy build
+[percy] Failure: Snapshot command was not called
+[percy] Failure Reason: Snapshot Command was not called. please check your CI for errors
+[percy] Suggestion: Try using percy snapshot command to take snapshots
+[percy] Refer to the below Doc Links for the same
+[percy] * https://www.browserstack.com/docs/percy/take-percy-snapshots/
+[percy] Build's CLI and CI logs sent successfully. Please share this log ID with Percy team in case of any issues - 45379766_build_45379766_cli_5514e09d39c52425bc3ee62a4f29f6620faf0262
+[percy] Notice: Percy collects CI logs to improve service and enhance your experience. These logs help us debug issues and provide insights on your dashboards, making it easier to optimize the product experience. Logs are stored securely for 30 days. You can opt out anytime with export PERCY_CLIENT_ERROR_LOGS=false, but keeping this enabled helps us offer the best support and features.
+[percy] Percy has started!
+[[95mpercy[39m] [com.browserstack.Selfheal-selfHeal-click-0] : Starting automate screenshot capture ...
+[percy] Snapshot taken: com.browserstack.Selfheal-selfHeal-click-0
+[percy] Finalized build #3: https://percy.io/9560f98d/web/testing-ai-agent-442f7f5d/builds/45379818
+[percy] Build's CLI and CI logs sent successfully. Please share this log ID with Percy team in case of any issues - 45379818_build_45379818_cli_3f6ed74a0982136f1ba0a6360a3d3246f29c5147
+[percy] Notice: Percy collects CI logs to improve service and enhance your experience. These logs help us debug issues and provide insights on your dashboards, making it easier to optimize the product experience. Logs are stored securely for 30 days. You can opt out anytime with export PERCY_CLIENT_ERROR_LOGS=false, but keeping this enabled helps us offer the best support and features.
+[percy] Percy has started!
+percy(68908) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68912) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68913) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68914) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68915) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68916) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68917) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68918) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68919) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68920) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68922) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68923) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68924) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68927) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68928) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68932) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68933) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68938) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68939) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68945) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68947) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68948) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68960) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68961) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68962) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68963) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68971) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68979) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68980) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68982) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68984) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68990) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(68995) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69042) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69047) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69048) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69050) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69051) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69055) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69172) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69184) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69195) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69200) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69207) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69215) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69359) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69371) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69393) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69397) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69403) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69413) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69506) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69517) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69526) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69530) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69536) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69552) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69668) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69677) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69683) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69694) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69699) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69707) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69792) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69844) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69853) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69855) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69858) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69859) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69862) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69863) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69867) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69868) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69869) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69873) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69918) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69920) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69921) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69922) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69923) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69926) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69944) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69946) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69947) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69948) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69949) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69953) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69962) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69965) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69966) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69967) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69968) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69971) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69976) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69977) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69978) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69980) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69984) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69989) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69994) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69995) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69996) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69997) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(69998) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70001) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70005) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70007) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70008) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70009) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70010) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70013) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70025) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70027) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70029) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70030) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70031) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70034) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70036) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70037) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70038) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70039) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70040) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70043) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70048) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70052) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70053) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70054) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70055) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70058) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70060) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70061) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70062) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70063) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70064) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70067) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70069) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70070) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70071) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70072) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70073) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70076) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70079) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70080) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70081) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70082) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70083) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70087) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70095) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70097) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70098) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70099) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70100) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70103) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70107) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70108) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70109) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70110) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70111) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70114) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70116) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70117) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70118) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70119) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70120) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70123) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70125) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70126) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70127) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70128) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70129) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70132) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70134) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70135) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70136) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70137) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70138) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70141) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70144) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70145) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70146) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70147) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70148) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70151) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70153) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70154) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70155) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70156) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70157) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70160) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70176) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70177) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70178) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70179) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70181) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70184) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[percy] Finalized build #4: https://percy.io/9560f98d/web/testing-ai-agent-442f7f5d/builds/45380169
+[percy] Detected error for percy build
+[percy] Failure: Snapshot command was not called
+[percy] Failure Reason: Snapshot Command was not called. please check your CI for errors
+[percy] Suggestion: Try using percy snapshot command to take snapshots
+[percy] Refer to the below Doc Links for the same
+[percy] * https://www.browserstack.com/docs/percy/take-percy-snapshots/
+percy(70191) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[percy] Build's CLI and CI logs sent successfully. Please share this log ID with Percy team in case of any issues - 45380169_build_45380169_cli_595a56d4d8388b5d9c766b060a18feeee2086869
+percy(70192) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70193) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70194) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70195) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+percy(70198) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.

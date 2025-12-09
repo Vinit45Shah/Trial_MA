@@ -1,0 +1,15 @@
+userName: vinitshah_0PWrmA
+accessKey: fnoPydmzhtVxVhqkvjhK
+framework: testng
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+    browserVersion: 138.0
+parallelsPerPlatform: 1
+browserstackLocal: true
+buildName: test_MA
+projectName: Mark_Anthony_trial
+aiAuthoring: true
+accessibility: true
+selfHeal: true
